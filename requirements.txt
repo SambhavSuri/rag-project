@@ -1,0 +1,10 @@
+langchain-community
+langchain-openai
+weaviate-client>=4.0.0
+pypdf
+python-dotenv
+tiktoken # Often a dependency for OpenAI token counting, good to include
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+requests>=2.31.0

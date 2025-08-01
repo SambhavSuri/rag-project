@@ -1,0 +1,122 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+.env.staging
+.env.new
+.env.azure.template
+.env.example
+*.env
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Database files (if any local databases)
+*.db
+*.sqlite
+*.sqlite3
+
+# API keys and credentials (backup files)
+*.key
+*.pem
+credentials.json
+service-account.json
+
+# Large data files (if any)
+*.pdf
+*.csv
+*.json
+data/
+datasets/
+uploads/
+
+# Model files and embeddings (if cached locally)
+*.pkl
+*.pickle
+models/
+embeddings/
+vectors/
+
+# Streamlit specific
+.streamlit/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# RAG specific - ignore any local vector stores
+vectorstore/
+chroma_db/
+faiss_index/
+pinecone_index/
+
+# Weaviate local data (if using local instance)
+weaviate_data/
+weaviate_logs/
+
+# Azure specific (if any local configs)
+azure_config/
+azure_credentials/
+
+# Backup files
+*.backup
+*.bak
+*.old 
